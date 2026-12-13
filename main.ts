@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "My AI coworker never takes lunch, but somehow it still eats all the credit in our team meeting.";
+  "My AI coworker wrote 'per my last prompt' in Slack — congratulations, we've taught it passive aggression.";
 
 if (line.length < 1 || line.length > 120) {
   throw new Error(`entry must be 1-120 characters, got ${line.length}`);
